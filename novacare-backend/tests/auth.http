@@ -1,0 +1,10 @@
+
+### REGISTER PATIENT
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Test Patient",
+  "email": "patient@test.com",
+  "password": "Patient123"
+}
