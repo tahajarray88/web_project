@@ -6,3 +6,9 @@ prescriptions and book nurses for tasks, nurses handle those requests, and
 admins approve new professionals.
 
 **Built with:** React, Vite, Node.js, Express, MongoDB, JWT authentication.
+
+## Authors
+
+- Taha Jarray
+- Eya Sassi
+- Amina Sallouha Boujneh
